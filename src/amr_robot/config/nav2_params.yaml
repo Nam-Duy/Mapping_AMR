@@ -1,0 +1,51 @@
+amcl:
+  ros__parameters:
+    use_sim_time: true
+    alpha1: 0.2
+    alpha2: 0.2
+    alpha3: 0.2
+    alpha4: 0.2
+    base_frame_id: "base_link"
+    odom_frame_id: "odom"
+    global_frame_id: "map"
+    scan_topic: "scan"
+    min_particles: 500
+    max_particles: 2000
+    update_min_d: 0.25
+    update_min_a: 0.2
+    resample_interval: 1
+    laser_model_type: "likelihood_field"
+
+map_server:
+  ros__parameters:
+    use_sim_time: true
+    yaml_filename: "/home/nam/robot_ws/src/amr_robot/maps/my_map_save.yaml"
+
+planner_server:
+  ros__parameters:
+    use_sim_time: true
+    expected_planner_frequency: 5.0
+    planner_plugins: ["GridBased"]
+    GridBased:
+      plugin: "nav2_navfn_planner/NavfnPlanner"
+
+controller_server:
+  ros__parameters:
+    use_sim_time: true
+    controller_frequency: 10.0
+    controller_plugins: ["FollowPath"]
+    FollowPath:
+      plugin: "dwb_core::DWBLocalPlanner"
+      min_vel_x: 0.0
+      max_vel_x: 0.26
+      max_vel_theta: 1.0
+      min_vel_theta: -1.0
+
+bt_navigator:
+  ros__parameters:
+    use_sim_time: true
+    default_bt_xml_filename: "navigate_w_replanning_and_recovery.xml"
+
+recoveries_server:
+  ros__parameters:
+    use_sim_time: true
