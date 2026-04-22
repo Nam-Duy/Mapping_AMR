@@ -1,0 +1,1 @@
+/home/nam/AMR_Robot/src/amr_robot/launch/launch_sim.launch.py

@@ -21,7 +21,7 @@ def generate_launch_description():
             )
         ),
         launch_arguments={
-            'serial_port': '/dev/ttyUSB01',
+            'serial_port': '/dev/lidar',
             'serial_baudrate': '115200',
             'frame_id': 'laser'
         }.items()
@@ -36,15 +36,7 @@ def generate_launch_description():
                 'rsp.launch.py'
             )
         )
-    )
-
-    # 🔥 3. TF: base_link → laser
-    lidar_tf = Node(
-        package='tf2_ros',
-        executable='static_transform_publisher',
-        arguments=['0', '0', '0.1', '0', '0', '0', 'base_link', 'laser']
-    )
-
+    )   
     # 🔥 4. encoder_odom (QUAN TRỌNG NHẤT)
     encoder_odom = Node(
         package='amr_robot',
@@ -52,8 +44,8 @@ def generate_launch_description():
         name='encoder_odom',
         output='screen',
         parameters=[
-            {'port': '/dev/ttyUSB0'},
-            {'baudrate': 57600}
+            {'port': '/dev/esp32'},
+            {'baudrate': 115200}
         ]
     )
 
@@ -81,7 +73,6 @@ def generate_launch_description():
 
     return LaunchDescription([
         rsp,
-        lidar_tf,
         lidar,
         encoder_odom,   # 🔥 node chính của bạn
         slam,

@@ -1,0 +1,52 @@
+[0.000000] (-) TimerEvent: {}
+[0.001048] (amr_robot) JobQueued: {'identifier': 'amr_robot', 'dependencies': OrderedDict()}
+[0.001116] (amr_robot) JobStarted: {'identifier': 'amr_robot'}
+[0.099929] (-) TimerEvent: {}
+[0.200182] (-) TimerEvent: {}
+[0.300532] (-) TimerEvent: {}
+[0.321305] (amr_robot) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/nam/AMR_Robot/build/amr_robot/build', '--no-deps', 'symlink_data'], 'cwd': '/home/nam/AMR_Robot/build/amr_robot', 'env': {'LANGUAGE': 'en_US', 'USER': 'nam', 'LC_TIME': 'vi_VN', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/nam', 'OLDPWD': '/home/nam/AMR_Robot', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LC_MONETARY': 'vi_VN', 'MANAGERPID': '1631', 'SYSTEMD_EXEC_PID': '2056', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4248', 'COLCON_PREFIX_PATH': '/home/nam/AMR_Robot/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'nam', 'JOURNAL_STREAM': '8:16448', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/nam-ASUS-TUF-Dash-F15-FX517ZC-FX517ZC:@/tmp/.ICE-unix/1842,unix/nam-ASUS-TUF-Dash-F15-FX517ZC-FX517ZC:/tmp/.ICE-unix/1842', 'GDM_LANG': 'en_US', 'INVOCATION_ID': '3e0f6cfeb0c44c7b834a9d9bbb24dfad', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'vi_VN', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'LC_TELEPHONE': 'vi_VN', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/home/nam/.Xauthority', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '0', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/nam', 'AMENT_PREFIX_PATH': '/home/nam/AMR_Robot/install/amr_robot:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'vi_VN', 'TERMINATOR_UUID': 'urn:uuid:62d2383d-2d25-4147-a123-ffa20eb81ce6', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LC_MEASUREMENT': 'vi_VN', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'vi_VN', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/nam/AMR_Robot/build/amr_robot', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/nam/AMR_Robot/build/amr_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nam/AMR_Robot/install/amr_robot/lib/python3.10/site-packages:/home/nam/AMR_Robot/install/amr_robot/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'vi_VN', 'LC_PAPER': 'vi_VN', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[0.400669] (-) TimerEvent: {}
+[0.501010] (-) TimerEvent: {}
+[0.519641] (amr_robot) StdoutLine: {'line': b'running develop\n'}
+[0.590454] (amr_robot) StdoutLine: {'line': b'running egg_info\n'}
+[0.590626] (amr_robot) StdoutLine: {'line': b'creating amr_robot.egg-info\n'}
+[0.590704] (amr_robot) StdoutLine: {'line': b'writing amr_robot.egg-info/PKG-INFO\n'}
+[0.590928] (amr_robot) StdoutLine: {'line': b'writing dependency_links to amr_robot.egg-info/dependency_links.txt\n'}
+[0.591024] (amr_robot) StdoutLine: {'line': b'writing entry points to amr_robot.egg-info/entry_points.txt\n'}
+[0.591087] (amr_robot) StdoutLine: {'line': b'writing requirements to amr_robot.egg-info/requires.txt\n'}
+[0.591145] (amr_robot) StdoutLine: {'line': b'writing top-level names to amr_robot.egg-info/top_level.txt\n'}
+[0.591201] (amr_robot) StdoutLine: {'line': b"writing manifest file 'amr_robot.egg-info/SOURCES.txt'\n"}
+[0.591972] (amr_robot) StdoutLine: {'line': b"reading manifest file 'amr_robot.egg-info/SOURCES.txt'\n"}
+[0.592254] (amr_robot) StdoutLine: {'line': b"writing manifest file 'amr_robot.egg-info/SOURCES.txt'\n"}
+[0.593124] (amr_robot) StdoutLine: {'line': b'running build_ext\n'}
+[0.593249] (amr_robot) StdoutLine: {'line': b'Creating /home/nam/AMR_Robot/install/amr_robot/lib/python3.10/site-packages/amr-robot.egg-link (link to .)\n'}
+[0.593569] (amr_robot) StdoutLine: {'line': b'Installing encoder_odom script to /home/nam/AMR_Robot/install/amr_robot/lib/amr_robot\n'}
+[0.593733] (amr_robot) StdoutLine: {'line': b'Installing teleop_keyboard script to /home/nam/AMR_Robot/install/amr_robot/lib/amr_robot\n'}
+[0.593928] (amr_robot) StdoutLine: {'line': b'\n'}
+[0.594017] (amr_robot) StdoutLine: {'line': b'Installed /home/nam/AMR_Robot/build/amr_robot\n'}
+[0.594088] (amr_robot) StdoutLine: {'line': b'running symlink_data\n'}
+[0.594152] (amr_robot) StdoutLine: {'line': b'creating /home/nam/AMR_Robot/install/amr_robot/share/ament_index\n'}
+[0.594215] (amr_robot) StdoutLine: {'line': b'creating /home/nam/AMR_Robot/install/amr_robot/share/ament_index/resource_index\n'}
+[0.594277] (amr_robot) StdoutLine: {'line': b'creating /home/nam/AMR_Robot/install/amr_robot/share/ament_index/resource_index/packages\n'}
+[0.594655] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/resource/amr_robot -> /home/nam/AMR_Robot/install/amr_robot/share/ament_index/resource_index/packages\n'}
+[0.594705] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/package.xml -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot\n'}
+[0.594735] (amr_robot) StdoutLine: {'line': b'creating /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch\n'}
+[0.594763] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/launch/rsp.launch.py -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch\n'}
+[0.594792] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/launch/launch_sim.launch.py -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch\n'}
+[0.594818] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/launch/nav2.launch.py -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch\n'}
+[0.594843] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/launch/lidar.launch.py -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch\n'}
+[0.594867] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/launch/slam_toolbox.launch.py -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch\n'}
+[0.594892] (amr_robot) StdoutLine: {'line': b'creating /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description\n'}
+[0.594916] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/description/robot_core.xacro -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description\n'}
+[0.594940] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/description/robot.urdf.xacro -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description\n'}
+[0.594964] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/description/gazebo_control.xacro -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description\n'}
+[0.594995] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/description/inertial_macros.xacro -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description\n'}
+[0.595019] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/description/lidar.xacro -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description\n'}
+[0.595042] (amr_robot) StdoutLine: {'line': b'creating /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/config\n'}
+[0.595065] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/config/nav2_params.yaml -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/config\n'}
+[0.595092] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/config/mapper_params_online_async.yaml -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/config\n'}
+[0.595115] (amr_robot) StdoutLine: {'line': b'symbolically linking /home/nam/AMR_Robot/build/amr_robot/config/twist_mux.yaml -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/config\n'}
+[0.601216] (-) TimerEvent: {}
+[0.610472] (amr_robot) CommandEnded: {'returncode': 0}
+[0.616764] (amr_robot) JobEnded: {'identifier': 'amr_robot', 'rc': 0}
+[0.617041] (-) EventReactorShutdown: {}

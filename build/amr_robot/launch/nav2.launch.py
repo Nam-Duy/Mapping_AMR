@@ -1,0 +1,1 @@
+/home/nam/AMR_Robot/src/amr_robot/launch/nav2.launch.py

@@ -30,6 +30,7 @@ setup(
     entry_points={
         'console_scripts': [
             'encoder_odom = amr_robot.encoder_odom:main',
+            'teleop_keyboard = amr_robot.teleop_keyboard:main',
         ],
     },
 )

@@ -1,0 +1,41 @@
+[0.322s] Invoking command in '/home/nam/AMR_Robot/build/amr_robot': PYTHONPATH=/home/nam/AMR_Robot/build/amr_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nam/AMR_Robot/install/amr_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/nam/AMR_Robot/build/amr_robot/build --no-deps symlink_data
+[0.519s] running develop
+[0.589s] running egg_info
+[0.590s] creating amr_robot.egg-info
+[0.590s] writing amr_robot.egg-info/PKG-INFO
+[0.590s] writing dependency_links to amr_robot.egg-info/dependency_links.txt
+[0.590s] writing entry points to amr_robot.egg-info/entry_points.txt
+[0.590s] writing requirements to amr_robot.egg-info/requires.txt
+[0.590s] writing top-level names to amr_robot.egg-info/top_level.txt
+[0.590s] writing manifest file 'amr_robot.egg-info/SOURCES.txt'
+[0.591s] reading manifest file 'amr_robot.egg-info/SOURCES.txt'
+[0.591s] writing manifest file 'amr_robot.egg-info/SOURCES.txt'
+[0.592s] running build_ext
+[0.592s] Creating /home/nam/AMR_Robot/install/amr_robot/lib/python3.10/site-packages/amr-robot.egg-link (link to .)
+[0.593s] Installing encoder_odom script to /home/nam/AMR_Robot/install/amr_robot/lib/amr_robot
+[0.593s] Installing teleop_keyboard script to /home/nam/AMR_Robot/install/amr_robot/lib/amr_robot
+[0.593s] 
+[0.593s] Installed /home/nam/AMR_Robot/build/amr_robot
+[0.593s] running symlink_data
+[0.593s] creating /home/nam/AMR_Robot/install/amr_robot/share/ament_index
+[0.593s] creating /home/nam/AMR_Robot/install/amr_robot/share/ament_index/resource_index
+[0.593s] creating /home/nam/AMR_Robot/install/amr_robot/share/ament_index/resource_index/packages
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/resource/amr_robot -> /home/nam/AMR_Robot/install/amr_robot/share/ament_index/resource_index/packages
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/package.xml -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot
+[0.594s] creating /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/launch/rsp.launch.py -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/launch/launch_sim.launch.py -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/launch/nav2.launch.py -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/launch/lidar.launch.py -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/launch/slam_toolbox.launch.py -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/launch
+[0.594s] creating /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/description/robot_core.xacro -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/description/robot.urdf.xacro -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/description/gazebo_control.xacro -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/description/inertial_macros.xacro -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/description/lidar.xacro -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/description
+[0.594s] creating /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/config
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/config/nav2_params.yaml -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/config
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/config/mapper_params_online_async.yaml -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/config
+[0.594s] symbolically linking /home/nam/AMR_Robot/build/amr_robot/config/twist_mux.yaml -> /home/nam/AMR_Robot/install/amr_robot/share/amr_robot/config
+[0.609s] Invoked command in '/home/nam/AMR_Robot/build/amr_robot' returned '0': PYTHONPATH=/home/nam/AMR_Robot/build/amr_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nam/AMR_Robot/install/amr_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/nam/AMR_Robot/build/amr_robot/build --no-deps symlink_data

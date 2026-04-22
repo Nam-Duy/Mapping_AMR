@@ -10,6 +10,7 @@ setup.py
 ../../build/amr_robot/amr_robot.egg-info/zip-safe
 amr_robot/__init__.py
 amr_robot/encoder_odom.py
+amr_robot/teleop_keyboard.py
 config/mapper_params_online_async.yaml
 config/nav2_params.yaml
 config/twist_mux.yaml
